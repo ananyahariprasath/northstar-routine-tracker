@@ -1,0 +1,19 @@
+{
+  "name": "HabiHatch — Habit Tracker",
+  "short_name": "HabiHatch",
+  "description": "A private, playful command center for building better habits.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090612",
+  "theme_color": "#120b2d",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "assets/habihatch-logo.png",
+      "sizes": "1254x1254",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
